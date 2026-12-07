@@ -1,50 +1,38 @@
 # Listen & Speak
 
-**Listen & Speak** is an interactive web application designed to help users learn and practice pronunciation through audio.  
-The platform allows users to listen to the pronunciation of alphabet letters, example words, and custom text in real time.
+Interactive web app to **practice pronunciation in Spanish and English** using the browser's
+text-to-speech engine.
 
-It supports pronunciation in **Spanish and English**, making it suitable for language learners of different levels.
-
----
+**Live demo:** [listen-and-speak.vercel.app](https://listen-and-speak.vercel.app)
 
 ## Features
 
-- Alphabet pronunciation with audio feedback  
-- Example words for each letter  
-- Support for Spanish and English pronunciation  
-- Custom text input with real-time pronunciation  
-- Simple and intuitive user interface  
-- Educational and beginner-friendly approach  
+- **Alphabet**: hear how each letter is pronounced
+- **Examples**: a word for every letter, read aloud
+- **Phrases**: type any text and listen to it
+- Spanish and English for both the interface and the voice
+- No backend and no dependencies beyond React: speech runs on the Web Speech API (`SpeechSynthesis`)
 
----
+## Tech stack
 
-## Use Case
+React, TypeScript, Vite, Tailwind CSS, Web Speech API.
 
-This project is intended for:
+## Project structure
 
-- Language learners practicing pronunciation  
-- Educational demonstrations of text-to-speech features  
-- Exploring interactive learning experiences using web technologies  
+```
+src/
+├── modules/       # Main menu, Alphabet, Example and Phrase modules
+├── components/    # text-to-speech component
+├── utils/speech.ts
+├── context/       # language context
+└── translations/  # es / en
+```
 
----
-
-## Tech Stack
-
-- React  
-- TypeScript  
-- JavaScript Web Speech API (SpeechSynthesis)  
-- Modern CSS / UI styling  
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (latest LTS recommended)
-- npm or yarn
-
-### Installation
+## Getting started
 
 ```bash
 npm install
+npm run dev
+```
+
+Works in any modern browser with speech synthesis support (Chrome, Edge, Safari).
